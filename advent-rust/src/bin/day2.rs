@@ -6,7 +6,7 @@ fn main() {
     let mut sum = 0;
     let content_delim = ",";
     let id_delim = "-";
-    let content = std::fs::read_to_string("day2-input.txt").expect("Should be able to read");
+    let content = std::fs::read_to_string("inputs/day2-input.txt").expect("Should be able to read");
     for id in content.split(content_delim) {
         let mut split_ids = id.split(id_delim);
         let first_id = split_ids.next();

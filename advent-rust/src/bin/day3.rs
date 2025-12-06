@@ -4,7 +4,7 @@ fn main() {
 
 fn part_one_main() {
     let mut total_joltage: u32 = 0;
-    let content = std::fs::read_to_string("day3-input.txt").expect("Should be able to read");
+    let content = std::fs::read_to_string("inputs/day3-input.txt").expect("Should be able to read");
     let mut total_joltage: u32 = 0;
     for bank in content.split("\n") {
         if bank.len() > 0 {

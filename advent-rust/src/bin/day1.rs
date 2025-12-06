@@ -1,5 +1,5 @@
 fn main() {
-    let content = std::fs::read_to_string("advent-rust/input.txt").expect("Should be able to read");
+    let content = std::fs::read_to_string("inputs/input.txt").expect("Should be able to read");
     let mut dial: i32 = 50;
     let mut count: u32 = 0;
     for line in content.lines() {
